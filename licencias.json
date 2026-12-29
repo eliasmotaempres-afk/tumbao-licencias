@@ -1,10 +1,4 @@
 {
   "nota": "Licencias de Tumbao Tools. Solo codigos cifrados y fechas.",
-  "licencias": {
-    "b2508501ddc4ad93cd650a4d5ae5e3efc98ae02f5e9087841309b4b68dfe171c": {
-      "hasta": "2027-01-28T19:58:31.000Z",
-      "activa": true,
-      "creada": "2026-12-29T19:58:31.000Z"
-    }
-  }
+  "licencias": {}
 }
