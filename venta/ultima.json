@@ -1,8 +1,8 @@
 {
- "build": 51,
- "version": "1.3.0",
- "archivo": "Tumbao_Tools_VENTA_1.3.0_build51.zxp",
- "sha256": "b46b3a17b44f6aaa16444844eff8908cc35ec50e66cf156dd0a7725fac885d93",
- "notas": "Compilacion 51 (1.3.0): contador en cero al abrir After y aviso de actualizacion con boton",
- "fecha": "2027-01-01T02:07:24.310Z"
+ "build": 54,
+ "version": "1.4.0",
+ "archivo": "Tumbao_Tools_VENTA_1.4.0_build54.zxp",
+ "sha256": "90b3fcdb04e7263e21aaa2c5cae95bd1d67e6078b8bd465e65805f010a22e8ad",
+ "notas": "Compilacion 54 (1.4.0): arreglo de las ventanas CEPHtmlEngine",
+ "fecha": "2027-01-01T07:10:30.102Z"
 }
